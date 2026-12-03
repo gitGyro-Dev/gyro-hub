@@ -13,4 +13,4 @@ Runtime Ownership、Read-Only Projection、Explicit Inspection Contractsの責�
 
 ## 図版・制作
 A/B共通配色・フォント。SVGを編集用、PNG（2400×2240）をPDF掲載用とする。2ページ目は図2点のため補足文字が小さい。PDF内の図はラスター。
-- 原稿PDF: gyroos_application_jp_v0.1.pdf（GitHubへのバイナリ追加待ち）
+- 原稿PDF: gyroos_application_jp_v0.1.pdf（GitHub保存・配置確認済み）
