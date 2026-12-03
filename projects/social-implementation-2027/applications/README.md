@@ -13,3 +13,6 @@
 
 ## 2026-12-03 — A 資料制作
 [A GyroAuth 応募資料 v0.1](01_gyroauth/materials/README.md)：PDF・図3点はユーザー確認済み。SVGと本文・構成を保存。PDF/PNG原本もユーザーが追加コミット済み。配置確認済み。PoC動画未制作。B/C/Dへ共通構成を展開予定。
+
+## 2026-12-03 — B 資料制作
+[B Trajectory Security 応募資料 v0.1](02_trajectory_security/materials/README.md)：PDF（A4縦3ページ）と図3点はユーザー承認済み。SVG図3点、PDF本文・構成設計・資料READMEをGitHub保存済み。PDFとPNG原本のGitHubバイナリ追加は未完了。PoC動画未制作。C/Dへ共通構成を展開予定。
