@@ -12,4 +12,4 @@
 次工程: 原本保存、根拠・文字数・公開範囲の最終確認、説明図・PDF・PoC動画。全面Round 3は重大な未解決事項がある場合のみ。追加実証は既存成果と区別する。
 
 ## 2026-12-03 — A 資料制作
-[A GyroAuth 応募資料 v0.1](01_gyroauth/materials/README.md)：PDF・図3点はユーザー確認済み。SVGと本文・構成を保存。PDF/PNG原本の転送は未完了。PoC動画未制作。B/C/Dへ共通構成を展開予定。
+[A GyroAuth 応募資料 v0.1](01_gyroauth/materials/README.md)：PDF・図3点はユーザー確認済み。SVGと本文・構成を保存。PDF/PNG原本もユーザーが追加コミット済み。配置確認済み。PoC動画未制作。B/C/Dへ共通構成を展開予定。
