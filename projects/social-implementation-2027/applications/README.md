@@ -20,3 +20,7 @@
 
 ## 2026-12-03 — C 資料制作
 [C GyroOS 応募資料 v0.1](03_gyroos/materials/README.md)：PDF（A4縦3ページ）と図3点はユーザー承認済み。SVG・本文・構成設計・READMEを保存済み。PDF・PNG原本も追加済み。全10ファイルの配置確認済み（ハッシュ照合未実施）。PoC動画は別工程。
+
+
+## 2026-12-03 — D 資料制作
+[D Gyro Logic 応募資料 v0.1](04_gyrologic/materials/README.md)：PDF（A4縦3ページ）と図3点はユーザー承認済み。SVG・本文・構成設計・README保存済み。PDF・PNG原本追加待ち。全4テーマのPDF制作完了。動画は別工程。
