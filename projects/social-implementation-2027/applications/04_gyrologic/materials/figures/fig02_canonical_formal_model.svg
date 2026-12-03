@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1120" viewBox="0 0 1200 1120"><rect width="1200" height="1120" fill="white"/><g font-family="Noto Sans CJK JP, sans-serif">
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#627582"/></marker></defs>
+<text x="48" y="48" font-size="20" fill="#388B91" font-weight="700" text-anchor="start">GYRO PROJECT / GYRO LOGIC / FIGURE 02</text>
+<text x="48" y="111" font-size="46" fill="#142D40" font-weight="700" text-anchor="start">Canonical Coreと最小形式モデル</text>
+<text x="48" y="151" font-size="25" fill="#627582" font-weight="400" text-anchor="start">Invariant Core and Exploratory Formalization</text>
+<rect x="48" y="181" width="1104" height="205" rx="12" fill="#F1F6FA" stroke="#5688B0" stroke-width="2"/>
+<text x="76" y="220" font-size="30" fill="#142D40" font-weight="700" text-anchor="start">01  不変の基本原理 / Canonical Core</text>
+<rect x="76" y="242" width="330" height="119" rx="12" fill="white" stroke="#5688B0" stroke-width="2"/>
+<text x="241" y="283" font-size="34" fill="#142D40" font-weight="700" text-anchor="middle">Structure</text>
+<text x="241" y="325" font-size="21" fill="#142D40" font-weight="400" text-anchor="middle">何かが成立し得るあり方</text>
+<rect x="435" y="242" width="330" height="119" rx="12" fill="white" stroke="#5688B0" stroke-width="2"/>
+<text x="600" y="283" font-size="34" fill="#142D40" font-weight="700" text-anchor="middle">Slice</text>
+<text x="600" y="325" font-size="21" fill="#142D40" font-weight="400" text-anchor="middle">成立への経路を開く過程</text>
+<rect x="794" y="242" width="330" height="119" rx="12" fill="white" stroke="#5688B0" stroke-width="2"/>
+<text x="959" y="283" font-size="34" fill="#142D40" font-weight="700" text-anchor="middle">Stability</text>
+<text x="959" y="325" font-size="21" fill="#142D40" font-weight="400" text-anchor="middle">継続可能な成立として読める状態</text>
+<path d="M407 301 L433 301" stroke="#627582" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+<path d="M766 301 L792 301" stroke="#627582" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+<rect x="48" y="405" width="1104" height="568" rx="12" fill="#F3F6F8" stroke="#388B91" stroke-width="2"/>
+<text x="76" y="445" font-size="30" fill="#142D40" font-weight="700" text-anchor="start">02  探索的な形式化 / Minimal Formal Model</text>
+<text x="600" y="491" font-size="36" fill="#142D40" font-weight="700" text-anchor="middle">gₙ = (Sₙ, Bₙ, cₙ, Σₙ, aₙ, Kₙ)</text>
+<rect x="76" y="521" width="205" height="108" rx="12" fill="white" stroke="#5688B0" stroke-width="2"/>
+<text x="178" y="562" font-size="34" fill="#142D40" font-weight="700" text-anchor="middle">Sₙ</text>
+<text x="178" y="601" font-size="23" fill="#627582" font-weight="400" text-anchor="middle">Structure</text>
+<rect x="326" y="521" width="240" height="108" rx="12" fill="#E7F2F2" stroke="#388B91" stroke-width="2"/>
+<text x="446" y="560" font-size="34" fill="#142D40" font-weight="700" text-anchor="middle">Σₙ</text>
+<text x="446" y="601" font-size="23" fill="#627582" font-weight="400" text-anchor="middle">Slice process</text>
+<rect x="611" y="521" width="240" height="108" rx="12" fill="#FFF8E9" stroke="#C29640" stroke-width="2"/>
+<text x="731" y="560" font-size="34" fill="#142D40" font-weight="700" text-anchor="middle">aₙ</text>
+<text x="731" y="601" font-size="24" fill="#142D40" font-weight="400" text-anchor="middle">局所的表出</text>
+<rect x="896" y="521" width="228" height="108" rx="12" fill="#E7F2F2" stroke="#388B91" stroke-width="2"/>
+<text x="1010" y="560" font-size="34" fill="#142D40" font-weight="700" text-anchor="middle">Kₙ</text>
+<text x="1010" y="601" font-size="23" fill="#627582" font-weight="400" text-anchor="middle">Stability Scene</text>
+<path d="M282 575 L325 575" stroke="#627582" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+<path d="M567 575 L610 575" stroke="#627582" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+<path d="M852 575 L895 575" stroke="#627582" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+<rect x="326" y="650" width="240" height="81" rx="12" fill="white" stroke="#5688B0" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="446" y="682" font-size="27" fill="#142D40" font-weight="700" text-anchor="middle">Bₙ / cₙ</text>
+<text x="446" y="713" font-size="22" fill="#627582" font-weight="400" text-anchor="middle">方向性 / 文脈</text>
+<path d="M446 650 L446 631" stroke="#627582" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+<rect x="611" y="650" width="513" height="81" rx="12" fill="white" stroke="#C29640" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="867" y="681" font-size="25" fill="#142D40" font-weight="700" text-anchor="middle">slice-done：局所的単位化</text>
+<text x="867" y="713" font-size="22" fill="#627582" font-weight="400" text-anchor="middle">事象の終端でも Stability でもない</text>
+<rect x="76" y="753" width="1048" height="188" rx="12" fill="white" stroke="#388B91" stroke-width="2"/>
+<text x="100" y="790" font-size="28" fill="#142D40" font-weight="700" text-anchor="start">Stability Scene — 構造化された局所場面</text>
+<rect x="100" y="809" width="486" height="104" rx="12" fill="#E7F2F2" stroke="#388B91" stroke-width="2"/>
+<text x="343" y="850" font-size="29" fill="#142D40" font-weight="700" text-anchor="middle">局所的な成立</text>
+<text x="343" y="886" font-size="23" fill="#627582" font-weight="400" text-anchor="middle">継続可能な成立として扱える</text>
+<rect x="614" y="809" width="486" height="104" rx="12" fill="#FFF8E9" stroke="#C29640" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="857" y="850" font-size="29" fill="#142D40" font-weight="700" text-anchor="middle">残された局所的未成立</text>
+<text x="857" y="886" font-size="22" fill="#627582" font-weight="400" text-anchor="middle">residual local not-yet（共存し得る）</text>
+<rect x="48" y="990" width="1104" height="64" rx="12" fill="#E7F2F2" stroke="none" stroke-width="2"/>
+<text x="600" y="1032" font-size="32" fill="#142D40" font-weight="700" text-anchor="middle">Canonical Definition ≠ Formal Candidate</text>
+<text x="48" y="1081" font-size="21" fill="#627582" font-weight="400" text-anchor="start">模式図：矢印は必然的な成立や全域関数を意味しない。追加のCore要素は導入しない。</text>
+<text x="48" y="1107" font-size="19" fill="#627582" font-weight="400" text-anchor="start">出典：Gyro Logic 最小形式モデル（Jxiv: 10.51094/jxiv.6894）</text>
+</g></svg>
