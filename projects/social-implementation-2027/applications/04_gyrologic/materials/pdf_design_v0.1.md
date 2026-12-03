@@ -13,4 +13,4 @@ Figure 2：Canonical Coreと探索的な最小形式モデルを分離。Figure 
 
 ## 図版・制作
 A/B/C共通デザイン。SVGは編集用、PNG（2400×2240）は掲載用。2ページ目の補足文字は小さく、PDF内の図はラスター。
-原稿PDF：gyrologic_application_jp_v0.1.pdf（GitHubへのバイナリ追加待ち）。
+原稿PDF：gyrologic_application_jp_v0.1.pdf（GitHub保存・配置確認済み）。
