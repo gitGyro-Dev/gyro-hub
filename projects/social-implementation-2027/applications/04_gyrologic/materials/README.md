@@ -11,13 +11,13 @@
 - [Figure 2](figures/fig02_canonical_formal_model.svg)
 - [Figure 3](figures/fig03_contextual_tracing.svg)
 
-## バイナリ追加待ち
+## バイナリ保存済み
 - gyrologic_application_jp_v0.1.pdf
 - figures/fig01_local_establishment.png
 - figures/fig02_canonical_formal_model.png
 - figures/fig03_contextual_tracing.png
 
-ユーザー追加後に配置確認する。動画は別工程。
+全10ファイルの配置・名称・サイズ確認済み。PDFは既存Git Blobを維持してmaterials/へ移動済み。ローカル原本とのハッシュ照合は未実施。動画は別工程。
 
 ## 根拠・境界
 - https://doi.org/10.51094/jxiv.6894
