@@ -11,13 +11,13 @@
 - [Figure 2](figures/fig02_runtime_inspection.svg)
 - [Figure 3](figures/fig03_bounded_runtime_poc.svg)
 
-## バイナリ追加待ち
+## バイナリ保存済み
 - gyroos_application_jp_v0.1.pdf
 - figures/fig01_evaluation_response.png
 - figures/fig02_runtime_inspection.png
 - figures/fig03_bounded_runtime_poc.png
 
-PDF・PNG原本はユーザーによる追加コミット後に配置確認する。PoC動画は別工程。
+PDF・PNG原本はユーザー追加コミット済み。全10ファイルの配置確認済み（ハッシュ照合未実施）。PoC動画は別工程。
 
 ## 根拠・境界
 - https://doi.org/10.51094/jxiv.5842
