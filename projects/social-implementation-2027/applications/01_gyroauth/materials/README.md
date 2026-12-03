@@ -10,7 +10,9 @@
 - [PDF構成](pdf_design_v0.1.md)
 - [PDF本文（抽出・整形）](pdf_content_jp.md)
 
-承認済みPDFとPNG原本はバイナリ転送未完了。ファイル名: gyroauth_application_jp_v0.1.pdf、figures/fig01_criterion_comparison.png、figures/fig02_decision_separation.png、figures/fig03_poc_scenarios.png。原本を追加するまで保存完了とはしない。
+承認済みPDFとPNG原本はユーザーが追加コミット済み。配置・名称・サイズ確認済み（ハッシュ照合未実施）。
+- [PDF v0.1](gyroauth_application_jp_v0.1.pdf)
+- PNG: [Figure 1](figures/fig01_criterion_comparison.png) / [Figure 2](figures/fig02_decision_separation.png) / [Figure 3](figures/fig03_poc_scenarios.png)
 
 PoC保存済み結果: https://github.com/gitGyro-Dev/gyroauth/blob/main/results/criterion_update_summary.json
 P1は5ステージ中3ステージを図示。再実行未実施。実環境での優位性は主張しない。応募フォームで概要とPDFの併用可否は未確認。次工程はPoC動画、B資料制作。
