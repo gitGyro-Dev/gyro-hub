@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1120" viewBox="0 0 1200 1120"><rect width="1200" height="1120" fill="white"/><g font-family="Noto Sans CJK JP, sans-serif">
+<text x="48" y="48" font-size="20" fill="#388B91" font-weight="700" text-anchor="start">GYRO PROJECT / GYRO LOGIC / FIGURE 01</text>
+<text x="48" y="111" font-size="46" fill="#142D40" font-weight="700" text-anchor="start">流れ続ける世界と局所的な成立</text>
+<text x="48" y="151" font-size="25" fill="#627582" font-weight="400" text-anchor="start">Local Establishment within an Ongoing Event</text>
+<rect x="48" y="181" width="1104" height="385" rx="14" fill="#F1F6FA" stroke="#5688B0" stroke-width="2" />
+<text x="76" y="225" font-size="32" fill="#142D40" font-weight="700" text-anchor="start">01  事象は継続している</text>
+<text x="76" y="258" font-size="22" fill="#5688B0" font-weight="400" text-anchor="start">Ongoing Event — 川の流れ</text>
+<defs><clipPath id="river"><rect x="76" y="286" width="1048" height="223" rx="12"/></clipPath><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#5688B0"/></marker></defs><g clip-path="url(#river)">
+<path d="M40 345 C230 230 360 455 560 355 S890 280 1160 360 L1160 470 C890 390 760 410 560 465 S230 340 40 455 Z" stroke="none" stroke-width="0" fill="#DCEBF5" />
+<path d="M92 350 C230 285 360 435 560 365 S890 300 1100 370" stroke="#5688B0" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<path d="M92 382 C230 317 360 467 560 397 S890 332 1100 402" stroke="#5688B0" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<path d="M92 414 C230 349 360 499 560 429 S890 364 1100 434" stroke="#5688B0" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+</g>
+<rect x="456" y="286" width="288" height="223" rx="14" fill="none" stroke="#C29640" stroke-width="2" stroke-dasharray="10 7"/>
+<rect x="463" y="278" width="274" height="42" rx="14" fill="#FFF8E9" stroke="#C29640" stroke-width="2" />
+<text x="600" y="307" font-size="23" fill="#142D40" font-weight="700" text-anchor="middle">局所的な観測範囲</text>
+<text x="600" y="546" font-size="25" fill="#142D40" font-weight="700" text-anchor="middle">観測しても、川の流れは止まらない</text>
+<path d="M600 566 V596 M590 585 L600 597 L610 585" stroke="#627582" stroke-width="3" fill="none" />
+<rect x="48" y="607" width="1104" height="299" rx="14" fill="#F0F7F7" stroke="#388B91" stroke-width="2" />
+<text x="76" y="649" font-size="32" fill="#142D40" font-weight="700" text-anchor="start">02  目的・観測条件に応じて情報を扱う</text>
+<text x="76" y="682" font-size="22" fill="#627582" font-weight="400" text-anchor="start">異なる観測による局所的な成立の例</text>
+<rect x="76" y="710" width="340" height="155" rx="14" fill="white" stroke="#388B91" stroke-width="2" />
+<text x="246" y="743" font-size="21" fill="#627582" font-weight="400" text-anchor="middle">観測条件 A</text>
+<text x="246" y="793" font-size="38" fill="#142D40" font-weight="700" text-anchor="middle">水量</text>
+<text x="246" y="836" font-size="21" fill="#627582" font-weight="400" text-anchor="middle">一定区間の水の量</text>
+<rect x="430" y="710" width="340" height="155" rx="14" fill="white" stroke="#388B91" stroke-width="2" />
+<text x="600" y="743" font-size="21" fill="#627582" font-weight="400" text-anchor="middle">観測条件 B</text>
+<text x="600" y="793" font-size="38" fill="#142D40" font-weight="700" text-anchor="middle">流速</text>
+<text x="600" y="836" font-size="21" fill="#627582" font-weight="400" text-anchor="middle">位置・時間に応じた速さ</text>
+<rect x="784" y="710" width="340" height="155" rx="14" fill="white" stroke="#388B91" stroke-width="2" />
+<text x="954" y="743" font-size="21" fill="#627582" font-weight="400" text-anchor="middle">観測条件 C</text>
+<text x="954" y="793" font-size="38" fill="#142D40" font-weight="700" text-anchor="middle">水質</text>
+<text x="954" y="836" font-size="21" fill="#627582" font-weight="400" text-anchor="middle">採水・測定条件に応じた性質</text>
+<text x="600" y="891" font-size="23" fill="#388B91" font-weight="700" text-anchor="middle">それぞれの条件の下で、一つの情報として扱える</text>
+<rect x="48" y="930" width="1104" height="94" rx="14" fill="#E7F2F2" stroke="#388B91" stroke-width="2" />
+<text x="600" y="987" font-size="40" fill="#142D40" font-weight="700" text-anchor="middle">局所的な成立 ≠ 事象全体の終了</text>
+<text x="48" y="1061" font-size="20" fill="#627582" font-weight="400" text-anchor="start">概念図：川そのものをStructureと同一視しない。</text>
+<text x="48" y="1090" font-size="20" fill="#627582" font-weight="400" text-anchor="start">観測例はSliceの説明の一例であり、単なる抽出に限定するものではない。</text>
+</g></svg>
