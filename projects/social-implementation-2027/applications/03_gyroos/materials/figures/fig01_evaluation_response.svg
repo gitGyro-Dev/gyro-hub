@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1120" viewBox="0 0 1200 1120"><rect width="1200" height="1120" fill="white"/><g font-family="Noto Sans CJK JP, sans-serif">
+<text x="48" y="48" font-size="20" fill="#388B91" font-weight="700" text-anchor="start">GYRO PROJECT / GYROOS / FIGURE 01</text>
+<text x="48" y="111" font-size="46" fill="#142D40" font-weight="700" text-anchor="start">「わからない」を次の処理につなげる</text>
+<text x="48" y="151" font-size="25" fill="#627582" font-weight="400" text-anchor="start">Separating Evaluation from Operator Response</text>
+<rect x="48" y="181" width="1104" height="76" rx="14" fill="#F3F6F8" stroke="#5688B0" stroke-width="2"/>
+<text x="600" y="215" font-size="29" fill="#142D40" font-weight="700" text-anchor="middle">処理中に得られた結果・観測情報</text>
+<text x="600" y="242" font-size="19" fill="#627582" font-weight="400" text-anchor="middle">Process Result / Evidence</text>
+<path d="M600 257 V281 M590 271 L600 283 L610 271" fill="none" stroke="#627582" stroke-width="3"/>
+<rect x="48" y="291" width="1104" height="200" rx="14" fill="#F1F6FA" stroke="#5688B0" stroke-width="2"/>
+<text x="76" y="329" font-size="32" fill="#142D40" font-weight="700" text-anchor="start">01  現在の状態を評価する</text>
+<text x="76" y="360" font-size="22" fill="#5688B0" font-weight="400" text-anchor="start">Slice Result / Stability Evaluation</text>
+<rect x="76" y="380" width="340" height="87" rx="10" fill="white" stroke="#388B91" stroke-width="2"/>
+<text x="246" y="415" font-size="27" fill="#142D40" font-weight="700" text-anchor="middle">確認できた</text>
+<text x="246" y="446" font-size="19" fill="#627582" font-weight="400" text-anchor="middle">確認可能な情報</text>
+<rect x="430" y="380" width="340" height="87" rx="10" fill="white" stroke="#C29640" stroke-width="2"/>
+<text x="600" y="415" font-size="27" fill="#142D40" font-weight="700" text-anchor="middle">情報が不足</text>
+<text x="600" y="446" font-size="19" fill="#627582" font-weight="400" text-anchor="middle">追加情報が必要な場合</text>
+<rect x="784" y="380" width="340" height="87" rx="10" fill="white" stroke="#627582" stroke-width="2"/>
+<text x="954" y="415" font-size="27" fill="#142D40" font-weight="700" text-anchor="middle">評価できない</text>
+<text x="954" y="446" font-size="19" fill="#627582" font-weight="400" text-anchor="middle">現在の観測では困難</text>
+<path d="M600 491 V519 M590 509 L600 521 L610 509" fill="none" stroke="#627582" stroke-width="3"/>
+<rect x="48" y="529" width="1104" height="318" rx="14" fill="#F0F7F7" stroke="#388B91" stroke-width="2"/>
+<text x="76" y="570" font-size="32" fill="#142D40" font-weight="700" text-anchor="start">02  次の処理を決定する</text>
+<text x="76" y="602" font-size="22" fill="#388B91" font-weight="400" text-anchor="start">Operator Response / Loop Controller</text>
+<rect x="76" y="620" width="340" height="88" rx="10" fill="white" stroke="#388B91" stroke-width="2"/>
+<text x="246" y="657" font-size="30" fill="#142D40" font-weight="700" text-anchor="middle">継続</text>
+<text x="246" y="686" font-size="22" fill="#388B91" font-weight="700" text-anchor="middle">CONTINUE</text>
+<rect x="430" y="620" width="340" height="88" rx="10" fill="white" stroke="#C29640" stroke-width="2"/>
+<text x="600" y="657" font-size="30" fill="#142D40" font-weight="700" text-anchor="middle">保留</text>
+<text x="600" y="686" font-size="22" fill="#C29640" font-weight="700" text-anchor="middle">DEFER</text>
+<rect x="784" y="620" width="340" height="88" rx="10" fill="white" stroke="#5688B0" stroke-width="2"/>
+<text x="954" y="657" font-size="30" fill="#142D40" font-weight="700" text-anchor="middle">再観測</text>
+<text x="954" y="686" font-size="22" fill="#5688B0" font-weight="700" text-anchor="middle">RESLICE</text>
+<rect x="76" y="722" width="340" height="88" rx="10" fill="white" stroke="#5688B0" stroke-width="2"/>
+<text x="246" y="759" font-size="30" fill="#142D40" font-weight="700" text-anchor="middle">調整</text>
+<text x="246" y="788" font-size="22" fill="#5688B0" font-weight="700" text-anchor="middle">ADJUST</text>
+<rect x="430" y="722" width="340" height="88" rx="10" fill="white" stroke="#5688B0" stroke-width="2"/>
+<text x="600" y="759" font-size="30" fill="#142D40" font-weight="700" text-anchor="middle">再構成</text>
+<text x="600" y="788" font-size="22" fill="#5688B0" font-weight="700" text-anchor="middle">JUMP</text>
+<rect x="784" y="722" width="340" height="88" rx="10" fill="white" stroke="#B96B60" stroke-width="2"/>
+<text x="954" y="759" font-size="30" fill="#142D40" font-weight="700" text-anchor="middle">停止</text>
+<text x="954" y="788" font-size="22" fill="#B96B60" font-weight="700" text-anchor="middle">STOP</text>
+<path d="M600 847 V873 M590 863 L600 875 L610 863" fill="none" stroke="#627582" stroke-width="3"/>
+<rect x="48" y="883" width="1104" height="76" rx="14" fill="#E7F2F2" stroke="#388B91" stroke-width="2"/>
+<text x="600" y="916" font-size="30" fill="#142D40" font-weight="700" text-anchor="middle">応答に応じた継続関係を管理する</text>
+<text x="600" y="944" font-size="20" fill="#388B91" font-weight="400" text-anchor="middle">Runtime Continuity</text>
+<rect x="48" y="980" width="1104" height="69" rx="14" fill="#142D40" stroke="none" stroke-width="2"/>
+<text x="600" y="1024" font-size="36" fill="white" font-weight="700" text-anchor="middle">状態の評価 ≠ 次の応答の決定</text>
+<text x="48" y="1080" font-size="19" fill="#627582" font-weight="400" text-anchor="start">概念図：評価の例と応答は固定的な一対一対応ではない。</text>
+<text x="1152" y="1104" font-size="19" fill="#388B91" font-weight="700" text-anchor="end">01</text>
+</g></svg>
