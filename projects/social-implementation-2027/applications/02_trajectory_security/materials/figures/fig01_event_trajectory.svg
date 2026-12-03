@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1120" viewBox="0 0 1200 1120">
+<rect width="1200" height="1120" fill="white"/>
+<g font-family="Noto Sans CJK JP, sans-serif">
+<text x="40" y="43" font-size="19" fill="#388B91" font-weight="700" text-anchor="start">GYRO PROJECT / TRAJECTORY SECURITY / FIGURE 01</text>
+<rect x="40" y="59" width="1120" height="4" rx="0" fill="#388B91" stroke="none" stroke-width="2"/>
+<text x="600" y="119" font-size="44" fill="#142D40" font-weight="700" text-anchor="middle">すべての操作が許可されていても</text>
+<text x="600" y="157" font-size="23" fill="#627582" font-weight="400" text-anchor="middle">Individually valid events may compose an impermissible trajectory.</text>
+<rect x="40" y="190" width="1120" height="252" rx="12" fill="#F3F6F8" stroke="#C7D8E4" stroke-width="2"/>
+<text x="66" y="228" font-size="29" fill="#142D40" font-weight="700" text-anchor="start">01  個別操作の評価</text>
+<text x="1134" y="228" font-size="20" fill="#627582" font-weight="400" text-anchor="end">Individual Event Evaluation</text>
+<rect x="74" y="251" width="232" height="165" rx="12" fill="white" stroke="#B7D5D5" stroke-width="2"/>
+<circle cx="190" cy="289" r="22" fill="#388B91" stroke="white" stroke-width="3"/>
+<path d="M180 289 l7 8 l15 -17" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="190" y="344" font-size="29" fill="#142D40" font-weight="700" text-anchor="middle">ログイン</text>
+<text x="190" y="384" font-size="24" fill="#388B91" font-weight="700" text-anchor="middle">許可</text>
+<rect x="347" y="251" width="232" height="165" rx="12" fill="white" stroke="#B7D5D5" stroke-width="2"/>
+<circle cx="463" cy="289" r="22" fill="#388B91" stroke="white" stroke-width="3"/>
+<path d="M453 289 l7 8 l15 -17" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="463" y="344" font-size="29" fill="#142D40" font-weight="700" text-anchor="middle">API利用</text>
+<text x="463" y="384" font-size="24" fill="#388B91" font-weight="700" text-anchor="middle">許可</text>
+<rect x="621" y="251" width="232" height="165" rx="12" fill="white" stroke="#B7D5D5" stroke-width="2"/>
+<circle cx="737" cy="289" r="22" fill="#388B91" stroke="white" stroke-width="3"/>
+<path d="M727 289 l7 8 l15 -17" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="737" y="344" font-size="29" fill="#142D40" font-weight="700" text-anchor="middle">大量取得</text>
+<text x="737" y="384" font-size="24" fill="#388B91" font-weight="700" text-anchor="middle">許可</text>
+<rect x="894" y="251" width="232" height="165" rx="12" fill="white" stroke="#B7D5D5" stroke-width="2"/>
+<circle cx="1010" cy="289" r="22" fill="#388B91" stroke="white" stroke-width="3"/>
+<path d="M1000 289 l7 8 l15 -17" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1010" y="344" font-size="29" fill="#142D40" font-weight="700" text-anchor="middle">外部送信</text>
+<text x="1010" y="384" font-size="24" fill="#388B91" font-weight="700" text-anchor="middle">許可</text>
+<path d="M600 450 V481 m-10 -10 l10 12 l10 -12" fill="none" stroke="#627582" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="40" y="496" width="1120" height="432" rx="12" fill="#FCFAF9" stroke="#E3C9C4" stroke-width="2"/>
+<text x="66" y="536" font-size="29" fill="#142D40" font-weight="700" text-anchor="start">02  操作全体の評価</text>
+<text x="1134" y="536" font-size="20" fill="#627582" font-weight="400" text-anchor="end">Trajectory Evaluation</text>
+<path d="M85 746 C350 664 720 676 1115 706 L1115 807 C720 778 350 766 85 848 Z" fill="#E2F0EF" stroke="#388B91" stroke-width="2" stroke-dasharray="9 7"/>
+<text x="600" y="795" font-size="24" fill="#388B91" font-weight="700" text-anchor="middle">期待される業務の範囲（模式）</text>
+<path d="M190 785 L463 720 L737 652 L1010 600" fill="none" stroke="#B96B60" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="190" cy="785" r="15" fill="#388B91" stroke="white" stroke-width="3"/>
+<text x="190" y="758" font-size="23" fill="#142D40" font-weight="700" text-anchor="middle">ログイン</text>
+<circle cx="463" cy="720" r="15" fill="#388B91" stroke="white" stroke-width="3"/>
+<text x="463" y="693" font-size="23" fill="#142D40" font-weight="700" text-anchor="middle">API利用</text>
+<circle cx="737" cy="652" r="15" fill="#388B91" stroke="white" stroke-width="3"/>
+<text x="737" y="625" font-size="23" fill="#142D40" font-weight="700" text-anchor="middle">大量取得</text>
+<circle cx="1010" cy="600" r="15" fill="#388B91" stroke="white" stroke-width="3"/>
+<text x="1010" y="573" font-size="23" fill="#142D40" font-weight="700" text-anchor="middle">外部送信</text>
+<text x="1010" y="655" font-size="23" fill="#B96B60" font-weight="700" text-anchor="middle">許容範囲からの逸脱</text>
+<text x="600" y="890" font-size="32" fill="#B96B60" font-weight="700" text-anchor="middle">操作全体としては追加評価が必要</text>
+<rect x="40" y="951" width="1120" height="84" rx="12" fill="#EAF1F5" stroke="none" stroke-width="2"/>
+<text x="600" y="1005" font-size="36" fill="#142D40" font-weight="700" text-anchor="middle">個別操作の正当性 ≠ 操作全体の許容性</text>
+<text x="40" y="1070" font-size="20" fill="#627582" font-weight="400" text-anchor="start">概念図：軌跡・業務範囲は説明用。逸脱は攻撃の確定を意味しない。</text>
+<text x="40" y="1100" font-size="17" fill="#627582" font-weight="400" text-anchor="start">Gyro Project  /  Trajectory-Based Vulnerability Response</text>
+<text x="1160" y="1100" font-size="19" fill="#388B91" font-weight="700" text-anchor="end">01</text>
+</g></svg>
