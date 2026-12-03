@@ -23,4 +23,4 @@
 
 
 ## 2026-12-03 — D 資料制作
-[D Gyro Logic 応募資料 v0.1](04_gyrologic/materials/README.md)：PDF（A4縦3ページ）と図3点はユーザー承認済み。SVG・本文・構成設計・README保存済み。PDF・PNG原本追加待ち。全4テーマのPDF制作完了。動画は別工程。
+[D Gyro Logic 応募資料 v0.1](04_gyrologic/materials/README.md)：PDF（A4縦3ページ）と図3点はユーザー承認済み。SVG・本文・構成設計・README保存済み。PDF・PNG原本も保存済み。全10ファイルの配置確認済み（ローカル原本とのハッシュ照合未実施）。全4テーマのPDF制作・GitHub保存完了。動画は別工程。
