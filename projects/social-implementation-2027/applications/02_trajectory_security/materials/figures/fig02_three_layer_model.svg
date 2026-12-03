@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1120" viewBox="0 0 1200 1120"><rect width="1200" height="1120" fill="white"/><g font-family="Noto Sans CJK JP, sans-serif">
+<text x="40" y="43" font-size="19" fill="#388B91" font-weight="700" text-anchor="start">GYRO PROJECT / TRAJECTORY SECURITY / FIGURE 02</text>
+<rect x="40" y="59" width="1120" height="4" rx="0" fill="#388B91" stroke="none" stroke-width="2"/>
+<text x="600" y="119" font-size="44" fill="#142D40" font-weight="700" text-anchor="middle">予防・検知・応答の三層モデル</text>
+<text x="600" y="157" font-size="23" fill="#627582" font-weight="400" text-anchor="middle">Trajectory-Based Vulnerability Response</text>
+<rect x="40" y="180" width="1120" height="62" rx="12" fill="#F3F6F8" stroke="#C7D8E4" stroke-width="2"/>
+<text x="600" y="220" font-size="29" fill="#142D40" font-weight="700" text-anchor="middle">既存の情報システム・業務操作</text>
+<path d="M600 242 V254 m-7 -7 l7 9 l7 -9" fill="none" stroke="#627582" stroke-width="3"/>
+<rect x="40" y="263" width="1120" height="138" rx="12" fill="#EDF3F8" stroke="#5688B0" stroke-width="2"/>
+<text x="66" y="293" font-size="19" fill="#5688B0" font-weight="700" text-anchor="start">LAYER 01  /  PREVENTION</text>
+<text x="66" y="332" font-size="32" fill="#142D40" font-weight="700" text-anchor="start">Boundary / Negative Definition</text>
+<text x="66" y="371" font-size="27" fill="#142D40" font-weight="400" text-anchor="start">許容しない操作・状態遷移を定義する</text>
+<rect x="914" y="277" width="220" height="35" rx="6" fill="white" stroke="#5688B0" stroke-width="2"/>
+<text x="1024" y="301" font-size="19" fill="#5688B0" font-weight="700" text-anchor="middle">概念モデル</text>
+<path d="M600 401 V414 m-7 -7 l7 9 l7 -9" fill="none" stroke="#627582" stroke-width="3"/>
+<rect x="40" y="423" width="1120" height="186" rx="12" fill="#EDF6F5" stroke="#388B91" stroke-width="2"/>
+<text x="66" y="453" font-size="19" fill="#388B91" font-weight="700" text-anchor="start">LAYER 02  /  DETECTION</text>
+<text x="66" y="491" font-size="32" fill="#142D40" font-weight="700" text-anchor="start">Trajectory Detection</text>
+<text x="66" y="529" font-size="27" fill="#142D40" font-weight="400" text-anchor="start">ログから操作列を再構成し、逸脱を評価する</text>
+<rect x="914" y="437" width="220" height="35" rx="6" fill="white" stroke="#388B91" stroke-width="2"/>
+<text x="1024" y="461" font-size="19" fill="#388B91" font-weight="700" text-anchor="middle">合成ログPoC</text>
+<rect x="66" y="549" width="140" height="40" rx="6" fill="#D8EAE8" stroke="none" stroke-width="2"/>
+<text x="136" y="577" font-size="23" fill="#142D40" font-weight="700" text-anchor="middle">順序</text>
+<rect x="219" y="549" width="140" height="40" rx="6" fill="#D8EAE8" stroke="none" stroke-width="2"/>
+<text x="289" y="577" font-size="23" fill="#142D40" font-weight="700" text-anchor="middle">速度</text>
+<rect x="372" y="549" width="140" height="40" rx="6" fill="#D8EAE8" stroke="none" stroke-width="2"/>
+<text x="442" y="577" font-size="23" fill="#142D40" font-weight="700" text-anchor="middle">文脈</text>
+<rect x="525" y="549" width="140" height="40" rx="6" fill="#D8EAE8" stroke="none" stroke-width="2"/>
+<text x="595" y="577" font-size="23" fill="#142D40" font-weight="700" text-anchor="middle">範囲</text>
+<rect x="678" y="549" width="140" height="40" rx="6" fill="#D8EAE8" stroke="none" stroke-width="2"/>
+<text x="748" y="577" font-size="23" fill="#142D40" font-weight="700" text-anchor="middle">量</text>
+<rect x="831" y="549" width="140" height="40" rx="6" fill="#D8EAE8" stroke="none" stroke-width="2"/>
+<text x="901" y="577" font-size="23" fill="#142D40" font-weight="700" text-anchor="middle">権限</text>
+<rect x="984" y="549" width="140" height="40" rx="6" fill="#D8EAE8" stroke="none" stroke-width="2"/>
+<text x="1054" y="577" font-size="23" fill="#142D40" font-weight="700" text-anchor="middle">到達先</text>
+<path d="M600 609 V622 m-7 -7 l7 9 l7 -9" fill="none" stroke="#627582" stroke-width="3"/>
+<rect x="40" y="631" width="1120" height="141" rx="12" fill="#FBF6EA" stroke="#C29640" stroke-width="2"/>
+<text x="66" y="661" font-size="19" fill="#92702D" font-weight="700" text-anchor="start">LAYER 03  /  RESPONSE</text>
+<text x="66" y="700" font-size="32" fill="#142D40" font-weight="700" text-anchor="start">Stability Response</text>
+<text x="66" y="739" font-size="27" fill="#142D40" font-weight="400" text-anchor="start">評価結果に応じて段階的な対応候補を選択する</text>
+<rect x="914" y="645" width="220" height="35" rx="6" fill="white" stroke="#C29640" stroke-width="2"/>
+<text x="1024" y="669" font-size="19" fill="#92702D" font-weight="700" text-anchor="middle">合成ログPoC</text>
+<path d="M600 772 V785 m-7 -7 l7 9 l7 -9" fill="none" stroke="#627582" stroke-width="3"/>
+<rect x="40" y="794" width="360" height="79" rx="12" fill="#EDF6F5" stroke="#388B91" stroke-width="2"/>
+<text x="220" y="827" font-size="28" fill="#388B91" font-weight="700" text-anchor="middle">継続</text>
+<text x="220" y="855" font-size="20" fill="#388B91" font-weight="400" text-anchor="middle">continue</text>
+<rect x="420" y="794" width="360" height="79" rx="12" fill="#FBF6EA" stroke="#92702D" stroke-width="2"/>
+<text x="600" y="827" font-size="28" fill="#92702D" font-weight="700" text-anchor="middle">追加確認</text>
+<text x="600" y="855" font-size="20" fill="#92702D" font-weight="400" text-anchor="middle">challenge</text>
+<rect x="800" y="794" width="360" height="79" rx="12" fill="#FAEFED" stroke="#B96B60" stroke-width="2"/>
+<text x="980" y="827" font-size="28" fill="#B96B60" font-weight="700" text-anchor="middle">隔離</text>
+<text x="980" y="855" font-size="20" fill="#B96B60" font-weight="400" text-anchor="middle">isolate</text>
+<path d="M600 873 V886 m-7 -7 l7 9 l7 -9" fill="none" stroke="#627582" stroke-width="3"/>
+<rect x="40" y="895" width="1120" height="82" rx="12" fill="#F3F6F8" stroke="#627582" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="66" y="928" font-size="27" fill="#142D40" font-weight="700" text-anchor="start">既存の制御機能との連携</text>
+<text x="66" y="958" font-size="22" fill="#627582" font-weight="400" text-anchor="start">追加認証・処理制限・セッション隔離など</text>
+<text x="1134" y="944" font-size="22" fill="#627582" font-weight="700" text-anchor="end">今後の共同検証</text>
+<text x="40" y="1014" font-size="20" fill="#627582" font-weight="400" text-anchor="start">注：三層は提案モデルの役割区分。PoCは合成ログの評価と対応候補の出力まで。</text>
+<text x="40" y="1043" font-size="20" fill="#627582" font-weight="400" text-anchor="start">実システムへの制御実行や三層全体の実装を示すものではない。応答は代表例。</text>
+<rect x="40" y="1065" width="1120" height="2" rx="0" fill="#D5DFE5" stroke="none" stroke-width="2"/>
+<text x="40" y="1096" font-size="18" fill="#627582" font-weight="400" text-anchor="start">Gyro Project  |  doi.org/10.51094/jxiv.5440</text>
+<text x="1160" y="1096" font-size="18" fill="#388B91" font-weight="700" text-anchor="end">FIGURE 02</text>
+</g></svg>
