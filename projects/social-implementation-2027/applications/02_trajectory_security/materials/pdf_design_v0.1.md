@@ -22,4 +22,4 @@
 ## 関連資料
 - 応募概要: [proposal_v0.3.md](../proposal_v0.3.md)
 - PDF本文（抽出を基に整形）: [pdf_content_jp.md](pdf_content_jp.md)
-- 原稿PDF: trajectory_security_application_jp_v0.1.pdf （GitHubへのバイナリ追加待ち）
+- 原稿PDF: trajectory_security_application_jp_v0.1.pdf （GitHub保存・配置確認済み）
