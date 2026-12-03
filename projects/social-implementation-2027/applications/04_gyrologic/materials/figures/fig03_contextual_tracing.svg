@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1120" viewBox="0 0 1200 1120"><rect width="1200" height="1120" fill="white"/><g font-family="Noto Sans CJK JP, sans-serif">
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#388B91"/></marker></defs>
+<text x="48" y="48" font-size="20" fill="#388B91" font-weight="700" text-anchor="start">GYRO PROJECT / GYRO LOGIC / FIGURE 03</text>
+<text x="48" y="111" font-size="46" fill="#142D40" font-weight="700" text-anchor="start">局所的な成立と継続関係</text>
+<text x="48" y="151" font-size="25" fill="#627582" font-weight="400" text-anchor="start">Incorporated Readability / Continuity / Contextual Tracing</text>
+<rect x="48" y="180" width="1104" height="225" rx="12" fill="#F1F6FA" stroke="#5688B0" stroke-width="2"/>
+<text x="76" y="218" font-size="29" fill="#142D40" font-weight="700" text-anchor="start">01  Incorporated Readability — 後続の成立条件への関与</text>
+<rect x="76" y="239" width="255" height="87" rx="12" fill="white" stroke="#5688B0" stroke-width="2"/>
+<text x="203" y="273" font-size="26" fill="#142D40" font-weight="700" text-anchor="middle">局所的成立 gₙ</text>
+<text x="203" y="304" font-size="20" fill="#627582" font-weight="400" text-anchor="middle">成立した区別・関係</text>
+<rect x="420" y="239" width="340" height="87" rx="12" fill="white" stroke="#388B91" stroke-width="2"/>
+<text x="590" y="273" font-size="26" fill="#142D40" font-weight="700" text-anchor="middle">文脈の更新 Γₙ₊₁</text>
+<text x="590" y="304" font-size="20" fill="#627582" font-weight="400" text-anchor="middle">追加・修正・無効化など</text>
+<rect x="850" y="239" width="274" height="87" rx="12" fill="white" stroke="#5688B0" stroke-width="2"/>
+<text x="987" y="273" font-size="26" fill="#142D40" font-weight="700" text-anchor="middle">後続の成立条件</text>
+<text x="987" y="304" font-size="20" fill="#627582" font-weight="400" text-anchor="middle">利用可能になり得る</text>
+<path d="M331 282 H412" fill="none" stroke="#388B91" stroke-width="3" stroke-dasharray="" marker-end="url(#arrow)"/>
+<path d="M760 282 H842" fill="none" stroke="#388B91" stroke-width="3" stroke-dasharray="" marker-end="url(#arrow)"/>
+<text x="76" y="363" font-size="23" fill="#627582" font-weight="400" text-anchor="start">履歴の保存とは異なる。外部の変化も後続条件に関与し得る。</text>
+<rect x="48" y="423" width="1104" height="166" rx="12" fill="#F3F6F8" stroke="#AAB8C1" stroke-width="2"/>
+<text x="76" y="461" font-size="29" fill="#142D40" font-weight="700" text-anchor="start">02  Continuity Readability — 継続性を扱う条件</text>
+<rect x="76" y="478" width="237" height="52" rx="12" fill="white" stroke="#AAB8C1" stroke-width="2"/>
+<text x="194" y="512" font-size="24" fill="#142D40" font-weight="700" text-anchor="middle">関係の存在</text>
+<text x="329" y="512" font-size="27" fill="#388B91" font-weight="700" text-anchor="middle">≠</text>
+<rect x="346" y="478" width="237" height="52" rx="12" fill="white" stroke="#AAB8C1" stroke-width="2"/>
+<text x="464" y="512" font-size="24" fill="#142D40" font-weight="700" text-anchor="middle">追跡可能性</text>
+<text x="599" y="512" font-size="27" fill="#388B91" font-weight="700" text-anchor="middle">≠</text>
+<rect x="616" y="478" width="237" height="52" rx="12" fill="white" stroke="#AAB8C1" stroke-width="2"/>
+<text x="734" y="512" font-size="24" fill="#142D40" font-weight="700" text-anchor="middle">許容性</text>
+<text x="869" y="512" font-size="27" fill="#388B91" font-weight="700" text-anchor="middle">≠</text>
+<rect x="886" y="478" width="237" height="52" rx="12" fill="white" stroke="#AAB8C1" stroke-width="2"/>
+<text x="1004" y="512" font-size="24" fill="#142D40" font-weight="700" text-anchor="middle">継続性の判断</text>
+<text x="76" y="565" font-size="23" fill="#627582" font-weight="400" text-anchor="start">継続性 ≠ 同一性：変化や同一性の断絶をまたいで継続し得る。</text>
+<rect x="48" y="607" width="1104" height="361" rx="12" fill="#F7FAFB" stroke="#388B91" stroke-width="2"/>
+<text x="76" y="646" font-size="29" fill="#142D40" font-weight="700" text-anchor="start">03  Contextual Tracing — 文脈に応じた関係の追跡</text>
+<text x="76" y="681" font-size="21" fill="#627582" font-weight="400" text-anchor="start">同じ関係候補群でも、Orientation・Context・Slice・Γ により異なる追跡が成立し得る。</text>
+<rect x="76" y="700" width="513" height="200" rx="12" fill="white" stroke="#C7D3DA" stroke-width="2"/>
+<text x="96" y="730" font-size="23" fill="#388B91" font-weight="700" text-anchor="start">条件 A</text>
+<path d="M141 800 L331 765" fill="none" stroke="#388B91" stroke-width="5" stroke-dasharray="" />
+<path d="M141 800 L331 850" fill="none" stroke="#AAB8C1" stroke-width="2" stroke-dasharray="7 6" />
+<path d="M331 765 L521 800" fill="none" stroke="#388B91" stroke-width="5" stroke-dasharray="" />
+<path d="M331 850 L521 800" fill="none" stroke="#AAB8C1" stroke-width="2" stroke-dasharray="7 6" />
+<path d="M331 765 L331 850" fill="none" stroke="#AAB8C1" stroke-width="2" stroke-dasharray="7 6" />
+<circle cx="141" cy="800" r="25" fill="#E8F0F6" stroke="#5688B0" stroke-width="2"/>
+<text x="141" y="808" font-size="24" fill="#142D40" font-weight="700" text-anchor="middle">g₁</text>
+<circle cx="331" cy="765" r="25" fill="#E8F0F6" stroke="#5688B0" stroke-width="2"/>
+<text x="331" y="773" font-size="24" fill="#142D40" font-weight="700" text-anchor="middle">g₂</text>
+<circle cx="331" cy="850" r="25" fill="#E8F0F6" stroke="#5688B0" stroke-width="2"/>
+<text x="331" y="858" font-size="24" fill="#142D40" font-weight="700" text-anchor="middle">g₃</text>
+<circle cx="521" cy="800" r="25" fill="#E8F0F6" stroke="#5688B0" stroke-width="2"/>
+<text x="521" y="808" font-size="24" fill="#142D40" font-weight="700" text-anchor="middle">g₄</text>
+<rect x="611" y="700" width="513" height="200" rx="12" fill="white" stroke="#C7D3DA" stroke-width="2"/>
+<text x="631" y="730" font-size="23" fill="#388B91" font-weight="700" text-anchor="start">条件 B</text>
+<path d="M676 800 L866 765" fill="none" stroke="#AAB8C1" stroke-width="2" stroke-dasharray="7 6" />
+<path d="M676 800 L866 850" fill="none" stroke="#388B91" stroke-width="5" stroke-dasharray="" />
+<path d="M866 765 L1056 800" fill="none" stroke="#AAB8C1" stroke-width="2" stroke-dasharray="7 6" />
+<path d="M866 850 L1056 800" fill="none" stroke="#388B91" stroke-width="5" stroke-dasharray="" />
+<path d="M866 765 L866 850" fill="none" stroke="#AAB8C1" stroke-width="2" stroke-dasharray="7 6" />
+<circle cx="676" cy="800" r="25" fill="#E8F0F6" stroke="#5688B0" stroke-width="2"/>
+<text x="676" y="808" font-size="24" fill="#142D40" font-weight="700" text-anchor="middle">g₁</text>
+<circle cx="866" cy="765" r="25" fill="#E8F0F6" stroke="#5688B0" stroke-width="2"/>
+<text x="866" y="773" font-size="24" fill="#142D40" font-weight="700" text-anchor="middle">g₂</text>
+<circle cx="866" cy="850" r="25" fill="#E8F0F6" stroke="#5688B0" stroke-width="2"/>
+<text x="866" y="858" font-size="24" fill="#142D40" font-weight="700" text-anchor="middle">g₃</text>
+<circle cx="1056" cy="800" r="25" fill="#E8F0F6" stroke="#5688B0" stroke-width="2"/>
+<text x="1056" y="808" font-size="24" fill="#142D40" font-weight="700" text-anchor="middle">g₄</text>
+<path d="M90 932 H145" fill="none" stroke="#388B91" stroke-width="5" stroke-dasharray="" />
+<text x="158" y="940" font-size="22" fill="#142D40" font-weight="400" text-anchor="start">追跡された関係</text>
+<path d="M465 932 H520" fill="none" stroke="#AAB8C1" stroke-width="2" stroke-dasharray="7 6" />
+<text x="533" y="940" font-size="22" fill="#142D40" font-weight="400" text-anchor="start">その他の関係候補</text>
+<rect x="48" y="984" width="1104" height="58" rx="12" fill="#E7F2F2" stroke="none" stroke-width="2"/>
+<text x="600" y="1022" font-size="32" fill="#142D40" font-weight="700" text-anchor="middle">Trajectory ≠ 時系列ログ ≠ 関係候補群そのもの</text>
+<text x="48" y="1072" font-size="21" fill="#627582" font-weight="400" text-anchor="start">概念図：関係の追跡例。ノード配置は時間順を意味せず、グラフを普遍的形式としない。</text>
+<text x="48" y="1100" font-size="21" fill="#627582" font-weight="400" text-anchor="start">追跡は条件依存・部分的・改訂可能。追加のCanonical Core要素ではない。</text>
+</g></svg>
