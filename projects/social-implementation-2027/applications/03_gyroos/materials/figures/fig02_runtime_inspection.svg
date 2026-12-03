@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1120" viewBox="0 0 1200 1120"><defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#388B91"/></marker></defs><rect width="1200" height="1120" fill="white"/>
+<text x="48" y="48" font-family="Noto Sans CJK JP" font-size="20" font-weight="700" fill="#388B91" text-anchor="start">GYRO PROJECT / GYROOS / FIGURE 02</text>
+<text x="48" y="108" font-family="Noto Sans CJK JP" font-size="46" font-weight="700" fill="#142D40" text-anchor="start">実行と観測・検査の分離</text>
+<text x="48" y="145" font-family="Noto Sans CJK JP" font-size="23" font-weight="400" fill="#627582" text-anchor="start">Runtime Ownership / Read-Only Projection / Explicit Inspection</text>
+<rect x="48" y="174" width="1104" height="392" rx="14" fill="#F3F6F8" stroke="#5688B0" stroke-width="2" />
+<text x="74" y="207" font-family="Noto Sans CJK JP" font-size="22" font-weight="700" fill="#5688B0" text-anchor="start">CANONICAL RUNTIME</text>
+<text x="1124" y="207" font-family="Noto Sans CJK JP" font-size="23" font-weight="700" fill="#5688B0" text-anchor="end">実行・記録の管理責任</text>
+<rect x="76" y="225" width="1048" height="58" rx="14" fill="white" stroke="#5688B0" stroke-width="2" />
+<text x="600" y="263" font-family="Noto Sans CJK JP" font-size="28" font-weight="700" fill="#142D40" text-anchor="middle">POST /loop/step   —   1要求 = 1 bounded Process</text>
+<path d="M600 283 L600 302" stroke="#388B91" stroke-width="3" fill="none" marker-end="url(#a)"/>
+<rect x="76" y="308" width="1048" height="99" rx="14" fill="#E7F2F2" stroke="#388B91" stroke-width="2" />
+<text x="600" y="345" font-family="Noto Sans CJK JP" font-size="30" font-weight="700" fill="#142D40" text-anchor="middle">Structure  →  Slice  →  Stability</text>
+<text x="600" y="385" font-family="Noto Sans CJK JP" font-size="25" font-weight="700" fill="#388B91" text-anchor="middle">Operator Response（Coreの外側）</text>
+<path d="M600 407 L600 426" stroke="#388B91" stroke-width="3" fill="none" marker-end="url(#a)"/>
+<rect x="76" y="432" width="1048" height="105" rx="14" fill="white" stroke="#5688B0" stroke-width="2" />
+<text x="600" y="464" font-family="Noto Sans CJK JP" font-size="26" font-weight="700" fill="#142D40" text-anchor="middle">Canonical Runtime Ownership</text>
+<rect x="90" y="479" width="246" height="43" rx="14" fill="#E8EFF5" stroke="none" stroke-width="2" />
+<text x="213" y="507" font-family="Noto Sans CJK JP" font-size="20" font-weight="700" fill="#142D40" text-anchor="middle">Current Scope</text>
+<rect x="349" y="479" width="246" height="43" rx="14" fill="#E8EFF5" stroke="none" stroke-width="2" />
+<text x="472" y="507" font-family="Noto Sans CJK JP" font-size="20" font-weight="700" fill="#142D40" text-anchor="middle">Process Records</text>
+<rect x="608" y="479" width="246" height="43" rx="14" fill="#E8EFF5" stroke="none" stroke-width="2" />
+<text x="731" y="507" font-family="Noto Sans CJK JP" font-size="20" font-weight="700" fill="#142D40" text-anchor="middle">Trajectory</text>
+<rect x="867" y="479" width="246" height="43" rx="14" fill="#E8EFF5" stroke="none" stroke-width="2" />
+<text x="990" y="507" font-family="Noto Sans CJK JP" font-size="20" font-weight="700" fill="#142D40" text-anchor="middle">Memory</text>
+<path d="M600 566 L600 603" stroke="#388B91" stroke-width="3" fill="none" marker-end="url(#a)"/>
+<text x="622" y="591" font-family="Noto Sans CJK JP" font-size="20" font-weight="400" fill="#388B91" text-anchor="start">明示的に供給された出力・参照</text>
+<rect x="48" y="610" width="1104" height="274" rx="14" fill="#F5FAFA" stroke="#388B91" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="74" y="644" font-family="Noto Sans CJK JP" font-size="22" font-weight="700" fill="#388B91" text-anchor="start">READ-ONLY / NON-CANONICAL</text>
+<text x="1124" y="644" font-family="Noto Sans CJK JP" font-size="23" font-weight="700" fill="#388B91" text-anchor="end">観測・検査の責任</text>
+<rect x="76" y="663" width="495" height="131" rx="14" fill="white" stroke="#388B91" stroke-width="2" />
+<text x="323" y="700" font-family="Noto Sans CJK JP" font-size="27" font-weight="700" fill="#142D40" text-anchor="middle">Read-Only Projection</text>
+<text x="323" y="738" font-family="Noto Sans CJK JP" font-size="23" font-weight="400" fill="#142D40" text-anchor="middle">実行出力を読み取り専用で観測</text>
+<text x="323" y="771" font-family="Noto Sans CJK JP" font-size="21" font-weight="400" fill="#627582" text-anchor="middle">派生ビューを生成</text>
+<rect x="629" y="663" width="495" height="131" rx="14" fill="white" stroke="#388B91" stroke-width="2" />
+<text x="876" y="700" font-family="Noto Sans CJK JP" font-size="25" font-weight="700" fill="#142D40" text-anchor="middle">Explicit Inspection Contracts</text>
+<text x="876" y="738" font-family="Noto Sans CJK JP" font-size="23" font-weight="400" fill="#142D40" text-anchor="middle">明示的な入力・参照で検査</text>
+<text x="876" y="771" font-family="Noto Sans CJK JP" font-size="20" font-weight="400" fill="#627582" text-anchor="middle">要求内の成果物を生成（実験段階）</text>
+<rect x="76" y="809" width="1048" height="51" rx="14" fill="#F9ECE9" stroke="none" stroke-width="2" />
+<text x="600" y="842" font-family="Noto Sans CJK JP" font-size="25" font-weight="700" fill="#B96B60" text-anchor="middle">禁止：Runtimeの変更・履歴の書換え・応答の選択</text>
+<path d="M600 884 L600 918" stroke="#388B91" stroke-width="3" fill="none" marker-end="url(#a)"/>
+<rect x="48" y="924" width="1104" height="80" rx="14" fill="#F3F6F8" stroke="#627582" stroke-width="2" />
+<text x="600" y="956" font-family="Noto Sans CJK JP" font-size="27" font-weight="700" fill="#142D40" text-anchor="middle">External Consumer / 外部アプリケーション</text>
+<text x="600" y="985" font-family="Noto Sans CJK JP" font-size="22" font-weight="400" fill="#627582" text-anchor="middle">GyroAuthなど：解釈・応用判断はGyroOSの外側</text>
+<text x="48" y="1041" font-family="Noto Sans CJK JP" font-size="20" font-weight="400" fill="#627582" text-anchor="start">概念図：矢印は責任境界を越える明示的な情報参照・提供を表す。</text>
+<text x="48" y="1072" font-family="Noto Sans CJK JP" font-size="19" font-weight="400" fill="#627582" text-anchor="start">全API経路を示すものではない。現実装は単一ホスト・SQLite、vNextは実験段階。</text>
+</svg>
