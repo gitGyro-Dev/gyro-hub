@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1120" viewBox="0 0 1200 1120" role="img"><title>操作Trajectoryの評価と段階的応答</title><rect width="1200" height="1120" fill="white"/><g font-family="Noto Sans CJK JP, sans-serif">
+<text x="40" y="43" font-size="19" fill="#388B91" font-weight="700" text-anchor="start">GYRO PROJECT / TRAJECTORY SECURITY / FIGURE 03</text>
+<rect x="40" y="59" width="1120" height="4" rx="0" fill="#388B91" stroke="none" stroke-width="2"/>
+<text x="600" y="119" font-size="44" fill="#142D40" font-weight="700" text-anchor="middle">操作Trajectoryの評価と段階的応答</text>
+<text x="600" y="157" font-size="23" fill="#627582" font-weight="400" text-anchor="middle">PoC results — Three independent synthetic sessions</text>
+<rect x="40" y="184" width="1120" height="218" rx="12" fill="#EDF6F5" stroke="#388B91" stroke-width="2"/>
+<text x="65" y="220" font-size="30" fill="#142D40" font-weight="700" text-anchor="start">正常セッション</text>
+<text x="1135" y="219" font-size="19" fill="#388B91" font-weight="700" text-anchor="end">NORMAL</text>
+<text x="65" y="257" font-size="23" fill="#142D40" font-weight="400" text-anchor="start">ログイン → ダッシュボード閲覧 → 検索 → レコード閲覧 → ログアウト</text>
+<text x="65" y="295" font-size="21" fill="#627582" font-weight="700" text-anchor="start">Stability</text>
+<text x="785" y="295" font-size="30" fill="#388B91" font-weight="700" text-anchor="end">1.0000</text>
+<rect x="65" y="309" width="720" height="22" rx="5" fill="#DCE4E8" stroke="none" stroke-width="2"/>
+<rect x="65" y="309" width="720.0" height="22" rx="5" fill="#388B91" stroke="none" stroke-width="2"/>
+<text x="65" y="370" font-size="24" fill="#627582" font-weight="400" text-anchor="start">Deviation Δ = 0.000</text>
+<rect x="825" y="275" width="310" height="105" rx="9" fill="white" stroke="#388B91" stroke-width="2"/>
+<text x="980" y="301" font-size="18" fill="#627582" font-weight="400" text-anchor="middle">対応候補</text>
+<text x="980" y="337" font-size="32" fill="#388B91" font-weight="700" text-anchor="middle">継続</text>
+<text x="980" y="365" font-size="21" fill="#388B91" font-weight="400" text-anchor="middle">continue</text>
+<rect x="40" y="422" width="1120" height="218" rx="12" fill="#FBF5E9" stroke="#A67B29" stroke-width="2"/>
+<text x="65" y="458" font-size="30" fill="#142D40" font-weight="700" text-anchor="start">疑わしいセッション</text>
+<text x="1135" y="457" font-size="19" fill="#A67B29" font-weight="700" text-anchor="end">SUSPICIOUS</text>
+<text x="65" y="495" font-size="23" fill="#142D40" font-weight="400" text-anchor="start">ログイン → API利用 → エクスポート</text>
+<text x="65" y="533" font-size="21" fill="#627582" font-weight="700" text-anchor="start">Stability</text>
+<text x="785" y="533" font-size="30" fill="#A67B29" font-weight="700" text-anchor="end">0.6219</text>
+<rect x="65" y="547" width="720" height="22" rx="5" fill="#DCE4E8" stroke="none" stroke-width="2"/>
+<rect x="65" y="547" width="447.76800000000003" height="22" rx="5" fill="#A67B29" stroke="none" stroke-width="2"/>
+<text x="65" y="608" font-size="24" fill="#627582" font-weight="400" text-anchor="start">Deviation Δ = 0.475</text>
+<rect x="825" y="513" width="310" height="105" rx="9" fill="white" stroke="#A67B29" stroke-width="2"/>
+<text x="980" y="539" font-size="18" fill="#627582" font-weight="400" text-anchor="middle">対応候補</text>
+<text x="980" y="575" font-size="32" fill="#A67B29" font-weight="700" text-anchor="middle">追加確認</text>
+<text x="980" y="603" font-size="21" fill="#A67B29" font-weight="400" text-anchor="middle">challenge</text>
+<rect x="40" y="660" width="1120" height="218" rx="12" fill="#FBF0EE" stroke="#B96B60" stroke-width="2"/>
+<text x="65" y="696" font-size="30" fill="#142D40" font-weight="700" text-anchor="start">攻撃想定セッション</text>
+<text x="1135" y="695" font-size="19" fill="#B96B60" font-weight="700" text-anchor="end">ATTACK-LIKE</text>
+<text x="65" y="733" font-size="23" fill="#142D40" font-weight="400" text-anchor="start">ログイン → API利用 → 大量取得 → 外部送信</text>
+<text x="65" y="771" font-size="21" fill="#627582" font-weight="700" text-anchor="start">Stability</text>
+<text x="785" y="771" font-size="30" fill="#B96B60" font-weight="700" text-anchor="end">0.0669</text>
+<rect x="65" y="785" width="720" height="22" rx="5" fill="#DCE4E8" stroke="none" stroke-width="2"/>
+<rect x="65" y="785" width="48.168" height="22" rx="5" fill="#B96B60" stroke="none" stroke-width="2"/>
+<text x="65" y="846" font-size="24" fill="#627582" font-weight="400" text-anchor="start">Deviation Δ = 2.705</text>
+<rect x="825" y="751" width="310" height="105" rx="9" fill="white" stroke="#B96B60" stroke-width="2"/>
+<text x="980" y="777" font-size="18" fill="#627582" font-weight="400" text-anchor="middle">対応候補</text>
+<text x="980" y="813" font-size="32" fill="#B96B60" font-weight="700" text-anchor="middle">隔離</text>
+<text x="980" y="841" font-size="21" fill="#B96B60" font-weight="400" text-anchor="middle">isolate</text>
+<rect x="40" y="902" width="1120" height="86" rx="10" fill="#F3F6F8" stroke="none" stroke-width="2"/>
+<text x="65" y="935" font-size="22" fill="#142D40" font-weight="700" text-anchor="start">評価モデル（PoC）</text>
+<text x="65" y="969" font-size="26" fill="#142D40" font-weight="400" text-anchor="start">Δ = 7種類の逸脱の重み付き和     /     Stability = exp(−Δ)</text>
+<text x="40" y="1020" font-size="22" fill="#627582" font-weight="400" text-anchor="start">注：3件は独立した合成セッション。Stabilityは攻撃確率ではない。</text>
+<text x="40" y="1052" font-size="22" fill="#627582" font-weight="400" text-anchor="start">対応候補の出力を確認した結果であり、実際の隔離・遮断は未実施。</text>
+<rect x="40" y="1073" width="1120" height="2" rx="0" fill="#C7D8E4" stroke="none" stroke-width="2"/>
+<text x="40" y="1100" font-size="17" fill="#627582" font-weight="400" text-anchor="start">Source: GyroAuth / trajectory_vulnerability_response / outputs/results.json</text>
+<text x="1160" y="1100" font-size="17" fill="#627582" font-weight="400" text-anchor="end">Research PoC</text>
+</g></svg>
