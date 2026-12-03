@@ -16,3 +16,7 @@
 
 ## 2026-12-03 — B 資料制作
 [B Trajectory Security 応募資料 v0.1](02_trajectory_security/materials/README.md)：PDF（A4縦3ページ）と図3点はユーザー承認済み。SVG図3点、PDF本文・構成設計・資料READMEをGitHub保存済み。PDFとPNG原本もユーザーが追加コミット済み。全10ファイルの配置・名称・サイズ確認済み（ハッシュ照合未実施）。PoC動画未制作。C/Dへ共通構成を展開予定。
+
+
+## 2026-12-03 — C 資料制作
+[C GyroOS 応募資料 v0.1](03_gyroos/materials/README.md)：PDF（A4縦3ページ）と図3点はユーザー承認済み。SVG・本文・構成設計・READMEを保存済み。PDF・PNG原本の追加待ち。PoC動画は別工程。
