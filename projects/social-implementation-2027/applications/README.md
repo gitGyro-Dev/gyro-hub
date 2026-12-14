@@ -24,3 +24,11 @@
 
 ## 2026-12-03 — D 資料制作
 [D Gyro Logic 応募資料 v0.1](04_gyrologic/materials/README.md)：PDF（A4縦3ページ）と図3点はユーザー承認済み。SVG・本文・構成設計・README保存済み。PDF・PNG原本も保存済み。全10ファイルの配置確認済み（ローカル原本とのハッシュ照合未実施）。全4テーマのPDF制作・GitHub保存完了。動画は別工程。
+
+
+## 2026-12-14 — 横断レビュー保存
+- [横断レビュー v0.1](reviews/cross_application_review_v0.1.md)
+- [指摘分類・対応方針 v0.1](reviews/cross_application_disposition_v0.1.md)
+- [最終応募方針 v0.1](strategy/final_submission_strategy_v0.1.md)
+
+全4テーマ Minor Revision。全4応募方針維持。PDF v0.1原則維持。F-01（D PDF配置）は完了。次工程は応募概要v0.4の限定修正と最終整合性確認。動画・提出準備は未完了。既存レビューは保持。
