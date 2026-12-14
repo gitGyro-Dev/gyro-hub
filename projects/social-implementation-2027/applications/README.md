@@ -32,3 +32,12 @@
 - [最終応募方針 v0.1](strategy/final_submission_strategy_v0.1.md)
 
 全4テーマ Minor Revision。全4応募方針維持。PDF v0.1原則維持。F-01（D PDF配置）は完了。次工程は応募概要v0.4の限定修正と最終整合性確認。動画・提出準備は未完了。既存レビューは保持。
+
+
+## 2026-12-14 — 応募概要 v0.4
+- [A](01_gyroauth/proposal_v0.4.md)：432字
+- [B](02_trajectory_security/proposal_v0.4.md)：453字
+- [C](03_gyroos/proposal_v0.4.md)：508字
+- [D](04_gyrologic/proposal_v0.4.md)：495字
+
+A-01/B-01/C-01/D-01反映。全タイトル50字・概要600字以内（CRLFでも適合）。v0.3とPDF v0.1維持。ユーザー確認・最終整合性確認待ち。未提出。
